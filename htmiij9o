@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook - Log In</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .logo-circle {
+            width: 100px;
+            height: 100px;
+            background: #1877f2;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .logo-circle svg {
+            width: 60px;
+            height: 60px;
+            fill: white;
+        }
+
+        .login-form {
+            width: 100%;
+        }
+
+        .input-field {
+            width: 100%;
+            background: #f5f5f5;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            padding: 18px 20px;
+            font-size: 16px;
+            color: #000000;
+            margin-bottom: 16px;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        .input-field::placeholder {
+            color: #65676b;
+        }
+
+        .input-field:focus {
+            background: #ffffff;
+            border-color: #1877f2;
+        }
+
+        .login-btn {
+            width: 100%;
+            background: #1877f2;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            padding: 16px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 8px;
+            margin-bottom: 24px;
+            transition: background 0.3s ease;
+            box-shadow: 0 2px 8px rgba(24, 119, 242, 0.4);
+        }
+
+        .login-btn:hover {
+            background: #166fe5;
+        }
+
+        .login-btn:active {
+            transform: scale(0.98);
+        }
+
+        .forgot-password {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .forgot-password a {
+            color: #1877f2;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .forgot-password a:hover {
+            text-decoration: underline;
+        }
+
+        .meta-logo {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .meta-logo svg {
+            width: 80px;
+            height: auto;
+            fill: #65676b;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                max-width: 100%;
+            }
+            
+            .logo {
+                margin-bottom: 40px;
+            }
+            
+            .logo-circle {
+                width: 90px;
+                height: 90px;
+            }
+            
+            .logo-circle svg {
+                width: 50px;
+                height: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <div class="logo-circle">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 216">
+                    <path d="M204.1 0H11.9C5.3 0 0 5.3 0 11.9v192.2c0 6.6 5.3 11.9 11.9 11.9h103.5v-83.6H87.2V99.8h28.1v-24c0-27.9 17-43.1 41.9-43.1 11.9 0 22.2.9 25.2 1.3v29.2h-17.3c-13.5 0-16.2 6.4-16.2 15.9v20.8h32.3l-4.2 32.6h-28.1V216h55.1c6.6 0 11.9-5.3 11.9-11.9V11.9C216 5.3 210.7 0 204.1 0z"/>
+                </svg>
+            </div>
+        </div>
+
+        <form class="login-form" action="#" method="POST">
+            <input type="text" class="input-field" placeholder="Mobile number or email address" required>
+            <input type="password" class="input-field" placeholder="Password" required>
+            <button type="submit" class="login-btn">Log In</button>
+        </form>
+
+        <div class="forgot-password">
+            <a href="#">Forgotten Password?</a>
+        </div>
+
+        <div class="meta-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 30">
+                <path d="M4.34 15.02c0-5.5 4.02-9.48 9.65-9.48 2.93 0 5.38 1.06 7.1 2.98l-2.83 2.67c-1.06-1.18-2.44-1.89-4.27-1.89-3.14 0-5.38 2.36-5.38 5.72s2.24 5.72 5.38 5.72c1.83 0 3.21-.71 4.27-1.89l2.83 2.67c-1.72 1.92-4.17 2.98-7.1 2.98-5.63 0-9.65-3.98-9.65-9.48zm27.66 9.23c-5.33 0-9.23-3.98-9.23-9.23s3.9-9.23 9.23-9.23 9.23 3.98 9.23 9.23-3.9 9.23-9.23 9.23zm0-14.69c-2.98 0-5.02 2.32-5.02 5.46s2.04 5.46 5.02 5.46 5.02-2.32 5.02-5.46-2.04-5.46-5.02-5.46zm18.9 0c-2.28 0-3.73 1.06-4.52 2.16V5.9h-4.21v17.95h4.21v-8.27c0-2.32 1.22-3.69 3.14-3.69s2.83 1.37 2.83 3.69v8.27h4.21v-9.15c0-3.86-2.16-6.14-5.66-6.14zm17.16 0c-2.4 0-4.19 1.02-5.25 2.91v-2.67h-4.21v13.77h4.21v-7.21c0-2.83 1.41-4.4 3.69-4.4 1.22 0 2.16.47 2.91 1.37l2.91-3.02c-1.22-1.37-2.95-2.04-4.26-2.04zm12.91 0c-2.28 0-3.73 1.06-4.52 2.16V5.9h-4.21v17.95h4.21v-8.27c0-2.32 1.22-3.69 3.14-3.69s2.83 1.37 2.83 3.69v8.27h4.21v-9.15c0-3.86-2.16-6.14-5.66-6.14zm16.71 14.88c-5.07 0-8.78-3.98-8.78-9.23s3.71-9.23 8.78-9.23c3.61 0 6.43 1.89 7.65 4.87l-3.69 2.04c-.63-1.65-2.04-2.71-3.96-2.71-2.83 0-4.73 2.16-4.73 5.03s1.89 5.03 4.73 5.03c1.92 0 3.33-1.06 3.96-2.71l3.69 2.04c-1.22 2.98-4.04 4.87-7.65 4.87zm15.36-.24c-2.44 0-4.19-.98-5.38-2.71l2.75-2.71c.71 1.02 1.65 1.57 2.79 1.57 1.37 0 2.08-.67 2.08-1.61v-.08c0-1.18-1.41-1.57-2.99-2.08-1.96-.63-4.17-1.53-4.17-4.36v-.08c0-2.79 2.28-4.48 5.18-4.48 2.2 0 3.9.75 5.07 2.16l-2.59 2.83c-.67-.83-1.49-1.3-2.52-1.3-1.18 0-1.81.59-1.81 1.45v.08c0 1.06 1.41 1.49 2.99 2.04 1.96.67 4.17 1.65 4.17 4.4v.08c0 3.06-2.4 4.6-5.38 4.6z"/>
+            </svg>
+        </div>
+    </div>
+</body>
+</html>
